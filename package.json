@@ -1,0 +1,14 @@
+{
+  "name": "radical-academy-portal",
+  "version": "1.0.0",
+  "description": "Complete School Management System for Radical Academy, Addis Ababa",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "nodemon server/index.js",
+    "install-all": "npm install && cd server && npm install"
+  },
+  "keywords": ["school", "management", "portal", "education"],
+  "author": "Radical Academy",
+  "license": "MIT"
+}
