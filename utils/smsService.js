@@ -1,6 +1,3 @@
-// SMS Service using local SMS API gateway
-// Configure with your SMS provider's API
-
 const sendSMS = async (phoneNumber, message) => {
   try {
     // This is a template - replace with your actual SMS provider
